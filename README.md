@@ -1,3 +1,5 @@
+> **Moved.** This page now lives in [just-barcodes/learn-pages](https://github.com/just-barcodes/learn-pages/tree/main/pages/learn-llm-agents) and is served at https://learn.rupprechter.ch/learn-llm-agents/. This repository is archived.
+
 # What is an AI agent?
 
 An interactive, visual learning page that walks from a plain chat model to a
